@@ -5,12 +5,14 @@
 #ifndef MEMORYMONITOR_H
 #define MEMORYMONITOR_H
 
+#include "qperformance_global.h"
+
 #include <QObject>
 #include <QQmlEngine>
 
 #include "pollingmonitor.h"
 
-class MemoryMonitor : public PollingMonitor
+class QPERFORMANCE_EXPORT MemoryMonitor : public PollingMonitor
 {
     Q_OBJECT
     QML_ELEMENT

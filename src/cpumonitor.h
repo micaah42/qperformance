@@ -5,13 +5,15 @@
 #ifndef CPUMONITOR_H
 #define CPUMONITOR_H
 
+#include "qperformance_global.h"
+
 #include <QObject>
 #include <QQmlEngine>
 #include <QTimer>
 
 #include "pollingmonitor.h"
 
-class CPUCore : public QObject
+class QPERFORMANCE_EXPORT CPUCore : public QObject
 {
     Q_OBJECT
     QML_ELEMENT
@@ -43,7 +45,7 @@ private:
     friend class CPUMonitor;
 };
 
-class CPUMonitor : public PollingMonitor
+class QPERFORMANCE_EXPORT CPUMonitor : public PollingMonitor
 {
     Q_OBJECT
     QML_ELEMENT

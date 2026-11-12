@@ -32,7 +32,7 @@ set_source_files_properties(${QML_SINGLETONS}
     PROPERTIES QT_QML_SINGLETON_TYPE TRUE
 )
 
-qt_add_library(${PROJECT_NAME} STATIC)
+qt_add_library(${PROJECT_NAME})
 
 qt_add_qml_module(${PROJECT_NAME}
     QML_FILES ${QML_FILES}
@@ -51,7 +51,11 @@ set_target_properties(${PROJECT_NAME} PROPERTIES
 
 target_compile_definitions(${PROJECT_NAME} PRIVATE
     $<$<OR:$<CONFIG:Debug>,$<CONFIG:RelWithDebInfo>>:QT_QML_DEBUG>
+    QPERFORMANCE_LIBRARY
 )
+if(NOT BUILD_SHARED_LIBS)
+    target_compile_definitions(${PROJECT_NAME} PUBLIC QPERFORMANCE_STATIC)
+endif()
 
 target_include_directories(${PROJECT_NAME} PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/src)
 

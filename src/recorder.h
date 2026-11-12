@@ -5,13 +5,15 @@
 #ifndef RECORDER_H
 #define RECORDER_H
 
+#include "qperformance_global.h"
+
 #include <QObject>
 #include <QQmlEngine>
 #include <QTimer>
 
 #include "monitor.h"
 
-class Recorder : public QObject
+class QPERFORMANCE_EXPORT Recorder : public QObject
 {
     Q_OBJECT
     QML_ELEMENT

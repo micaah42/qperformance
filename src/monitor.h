@@ -5,10 +5,12 @@
 #ifndef MONITOR_H
 #define MONITOR_H
 
+#include "qperformance_global.h"
+
 #include <QObject>
 #include <QQmlEngine>
 
-class Monitor : public QObject
+class QPERFORMANCE_EXPORT Monitor : public QObject
 {
     Q_OBJECT
     QML_ELEMENT

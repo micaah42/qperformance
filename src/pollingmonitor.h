@@ -5,12 +5,14 @@
 #ifndef POLLINGMONITOR_H
 #define POLLINGMONITOR_H
 
+#include "qperformance_global.h"
+
 #include <QObject>
 #include <QTimer>
 
 #include "monitor.h"
 
-class PollingMonitor : public Monitor
+class QPERFORMANCE_EXPORT PollingMonitor : public Monitor
 {
     Q_OBJECT
     Q_PROPERTY(int interval READ interval WRITE setInterval NOTIFY intervalChanged FINAL)

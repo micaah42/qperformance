@@ -5,6 +5,8 @@
 #ifndef FPSMONITOR_H
 #define FPSMONITOR_H
 
+#include "qperformance_global.h"
+
 #include <QElapsedTimer>
 #include <QObject>
 #include <QQmlEngine>
@@ -13,7 +15,7 @@
 
 #include "monitor.h"
 
-class Debouncer : public QObject
+class QPERFORMANCE_EXPORT Debouncer : public QObject
 {
     Q_OBJECT
     QML_ELEMENT
@@ -46,7 +48,7 @@ private:
     double _output;
 };
 
-class FPSMonitor : public Monitor
+class QPERFORMANCE_EXPORT FPSMonitor : public Monitor
 {
     Q_OBJECT
     QML_ELEMENT

@@ -5,13 +5,15 @@
 #ifndef PERFORMANCECHARTBASE_H
 #define PERFORMANCECHARTBASE_H
 
+#include "qperformance_global.h"
+
 #include <QElapsedTimer>
 #include <QQuickPaintedItem>
 #include <QTimer>
 
 #include "monitor.h"
 
-class PerformanceChartBase : public QQuickPaintedItem
+class QPERFORMANCE_EXPORT PerformanceChartBase : public QQuickPaintedItem
 {
     Q_OBJECT
     QML_ELEMENT

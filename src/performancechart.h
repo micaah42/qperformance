@@ -5,6 +5,8 @@
 #ifndef PERFORMANCECHART_H
 #define PERFORMANCECHART_H
 
+#include "qperformance_global.h"
+
 #include "performancechartbase.h"
 
 #include <deque>
@@ -18,7 +20,7 @@
  * Although it uses some inefficient image copying internally, this tradeoff can improve rendering performance
  * for high-frequency data visualization.
  */
-class PerformanceChart : public PerformanceChartBase
+class QPERFORMANCE_EXPORT PerformanceChart : public PerformanceChartBase
 {
     Q_OBJECT
     QML_ELEMENT

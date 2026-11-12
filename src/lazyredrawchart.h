@@ -5,6 +5,8 @@
 #ifndef LAZYREDRAWCHART_H
 #define LAZYREDRAWCHART_H
 
+#include "qperformance_global.h"
+
 #include <QImage>
 
 #include "performancechartbase.h"
@@ -18,7 +20,7 @@
  * Although it uses some inefficient image copying internally, this tradeoff can improve rendering performance
  * for high-frequency data visualization.
  */
-class LazyRedrawChart : public PerformanceChartBase
+class QPERFORMANCE_EXPORT LazyRedrawChart : public PerformanceChartBase
 {
     Q_OBJECT
     QML_ELEMENT

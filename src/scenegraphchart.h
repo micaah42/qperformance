@@ -5,6 +5,8 @@
 #ifndef SCENEGRAPHCHART_H
 #define SCENEGRAPHCHART_H
 
+#include "qperformance_global.h"
+
 #include <QColor>
 #include <QElapsedTimer>
 #include <QPointer>
@@ -22,7 +24,7 @@
  * Offers the same properties as PerformanceChart. Each series is drawn as one triangle strip
  * with a flat color material.
  */
-class SceneGraphChart : public QQuickItem
+class QPERFORMANCE_EXPORT SceneGraphChart : public QQuickItem
 {
     Q_OBJECT
     QML_ELEMENT

@@ -5,13 +5,15 @@
 #ifndef NETWORKMONITOR_H
 #define NETWORKMONITOR_H
 
+#include "qperformance_global.h"
+
 #include <QElapsedTimer>
 #include <QObject>
 #include <QQmlEngine>
 
 #include "pollingmonitor.h"
 
-class NetworkInterface : public QObject
+class QPERFORMANCE_EXPORT NetworkInterface : public QObject
 {
     Q_OBJECT
     QML_ELEMENT
@@ -53,7 +55,7 @@ private:
     friend class NetworkMonitor;
 };
 
-class NetworkMonitor : public PollingMonitor
+class QPERFORMANCE_EXPORT NetworkMonitor : public PollingMonitor
 {
     Q_OBJECT
     QML_ELEMENT
@@ -99,7 +101,7 @@ private:
     QList<NetworkInterface *> _interfaces;
 };
 
-class NetworkMonitorSingleton : public NetworkMonitor
+class QPERFORMANCE_EXPORT NetworkMonitorSingleton : public NetworkMonitor
 {
     Q_OBJECT
     QML_ELEMENT
