@@ -40,7 +40,7 @@ Recorder::DataPoints Recorder::readDataPoints(QIODevice *file)
 {
     auto bytes = file->read(QPerfDataPointsMagic.size());
     if (bytes != QPerfDataPointsMagic) {
-        qCCritical(self) << "invalid magic, got" << bytes.toHex('.') << "expected" << QPerfDataPointsMagic.toHex('.');
+        qCWarning(self) << "invalid magic, got" << bytes.toHex('.') << "expected" << QPerfDataPointsMagic.toHex('.');
         return {};
     }
 
