@@ -35,6 +35,7 @@ set_source_files_properties(${QML_SINGLETONS}
 qt_add_library(${PROJECT_NAME})
 
 qt_add_qml_module(${PROJECT_NAME}
+    RESOURCE_PREFIX /qt/qml
     QML_FILES ${QML_FILES}
     SOURCES ${SOURCES}
     URI QPerformanceQml

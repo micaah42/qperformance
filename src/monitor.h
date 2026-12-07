@@ -14,6 +14,7 @@ class QPERFORMANCE_EXPORT Monitor : public QObject
 {
     Q_OBJECT
     QML_ELEMENT
+    QML_UNCREATABLE("Abstract")
 
     Q_PROPERTY(bool active READ active NOTIFY activeChanged FINAL)
 
