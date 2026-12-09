@@ -35,16 +35,33 @@ class QPERFORMANCE_EXPORT PerformanceChartBase : public QQuickPaintedItem
     Q_PROPERTY(QList<double> lineWidths READ lineWidths WRITE setLineWidths NOTIFY lineWidthsChanged FINAL)
 
     /**
-     * @brief Redraws happen at most every maxUpdateInterval milliseconds or when new data is ready
+    * @brief Redraws happen at most every maxUpdateInterval milliseconds or when new data is ready.
      */
     Q_PROPERTY(int maxUpdateInterval READ maxUpdateInterval WRITE setMaxUpdateInterval NOTIFY maxUpdateIntervalChanged FINAL)
 
+    /**
+     * @brief Limits for the plotted minimum on the y-axis.
+     */
     Q_PROPERTY(double min READ min WRITE setMin NOTIFY minChanged FINAL)
+
+    /**
+     * @brief Limits for the plotted maximum on the y-axis.
+     */
     Q_PROPERTY(double max READ max WRITE setMax NOTIFY maxChanged FINAL)
 
+    /**
+     * @brief Minimum value currently in the plot.
+     */
     Q_PROPERTY(double minValue READ minValue WRITE setMinValue NOTIFY minValueChanged FINAL)
+    
+    /**
+     * @brief Maximum value currently in the plot.
+     */
     Q_PROPERTY(double maxValue READ maxValue WRITE setMaxValue NOTIFY maxValueChanged FINAL)
 
+    /**
+     * @brief Monitor to obtain data from.
+     */
     Q_PROPERTY(Monitor *monitor READ monitor WRITE setMonitor NOTIFY monitorChanged FINAL)
 
 public:
